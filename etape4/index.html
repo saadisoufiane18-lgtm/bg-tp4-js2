@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD-Persons</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="table_container">
+        <!-- tableau HTML : table, tr, th, td (vu dans le slide 49, ch.3 CSS) -->
+        <table id="table">
+            <tr class="row">
+                <th class="col_number">N°</th>
+                <th class="col_text">Nom</th>
+                <th class="col_text">Prénom</th>
+                <th class="col_number">Points</th>
+                <th class="col_chkbox">Select</th>
+            </tr>
+        </table>
+        <div id="container_summary">
+            <p id="p1">0 ligne(s)</p>
+            <p id="p2"></p>
+            <p id="p3">Total point(s)= 0</p>
+        </div>
+        <!-- bouton avec l'événement onclick (vu dans le slide 21, ch.4 JavaScript) -->
+        <button onclick="doInsert('nom', 'prenom', 10)">Ajouter</button>
+        <button onclick="consoleTableau()">Console Tableau</button>
+    </div>
+
+    <!-- script externe placé à la fin de la page (vu dans le slide 24, ch.4 JavaScript) -->
+    <script src="script.js"></script>
+</body>
+</html>

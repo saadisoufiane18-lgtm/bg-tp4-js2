@@ -1,0 +1,122 @@
+/* police et centrage de la page (vu dans le slide 41, ch.3 CSS) */
+body {
+    font-family: Calibri, Arial, sans-serif;
+}
+
+#table_container {
+    width: 700px;
+    margin: 30px auto;
+}
+
+/* style du tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #dddddd;
+    padding: 8px 12px;
+}
+
+th {
+    background-color: #007bb8;
+    color: white;
+}
+
+/* classes des colonnes (sélecteur de classe, vu dans le slide 27, ch.3 CSS) */
+.col_number {
+    width: 80px;
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    width: 80px;
+    text-align: center;
+}
+
+/* barre de résumé en flexbox (vu dans le slide 94, ch.3 CSS) */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    padding: 8px 12px;
+    background-color: #e4e4e4;
+    font-weight: bold;
+}
+
+#container_summary p {
+    margin: 0;
+}
+
+button {
+    margin-top: 10px;
+    padding: 6px 16px;
+    cursor: pointer;
+}
+
+/* formulaire sur une seule ligne */
+#form_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #cccccc;
+}
+
+#form_container button {
+    margin-top: 0;
+}
+
+.form_label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.form_field {
+    width: 130px;
+    padding: 4px;
+}
+
+/* couleurs des boutons */
+.btn-add,
+.btn-del,
+.btn-consol {
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-add {
+    background-color: green;
+}
+
+.btn-del {
+    background-color: #d9302c;
+}
+
+.btn-consol {
+    background-color: darkgoldenrod;
+}
+
+/* boutons alignés à droite */
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+/* fonction supplémentaire : champ de recherche */
+#search {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    padding: 6px;
+}
